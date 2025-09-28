@@ -123,8 +123,8 @@ else
 		"make par           			// compilar o código paralelo\n" ..
 		"make par --run <N> 			// compilar e executa o código paralelo com N sendo número de núcleos\n" ..
 		"make test seq      			// executar os testes do código sequencial\n" ..
-		"make test par <N>  			// executar os teste do código paralelo com N sendo número de núcleos" ..
-		"make random <lines> <path>     // gerar arquivos com dnas aleatorios, lines é quantidade de " 	
+		"make test par <N>  			// executar os teste do código paralelo com N sendo número de núcleos\n" ..
+		"make random <lines> <path> 		// gerar arquivos com dnas aleatorios, lines é quantidade de " 	
 	)
 end
 
